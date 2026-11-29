@@ -36,4 +36,4 @@ Propensity score matching, difference-in-differences, IPW / AIPW, Cox and negati
 
 ---
 
-Outside work: ♟️ chess (2500+ rated) · 🏀 basketball · 🎹 piano
+Outside work: ♟️ chess (2600+ rated) · 🏀 basketball · 🎹 piano
