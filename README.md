@@ -26,10 +26,6 @@ Data scientist for program evaluation across 20+ facilities and about 60,000 man
 - **Post-discharge intervention.** Negative binomial regression. About 20% fewer 30-day readmissions.
 - **HF screening rollout.** Co-author on a manuscript under peer review showing reduced urgent care and ED utilization after screening.
 
-## Project
-
-**[Diabetic Retinopathy Grading](https://github.com/skerk001/diabetic-retinopathy-research).** CNNs for 5-class retinopathy grading on APTOS 2019. Pretrained ResNet-50 at 384 px: 84.0% accuracy, weighted F1 = 0.844, quadratic weighted kappa = 0.916 on 701 held-out test images.
-
 ## Methods
 
 Propensity score matching, difference-in-differences, IPW / AIPW, Cox and negative binomial regression, diagnostic accuracy (ROC, DeLong), cohort design with ICD-10 / HCC definitions. Python, SQL, R.
