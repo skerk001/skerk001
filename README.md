@@ -28,7 +28,7 @@ Data scientist for program evaluation across 20+ facilities and about 60,000 man
 
 ## Project
 
-**[Diabetic Retinopathy Classification](https://github.com/skerk001/diabetic-retinopathy-classification).** Custom CNN for 5-class retinopathy grading. Weighted F1 = 0.94, outperforming ResNet-50 and VGG-16 on the same split.
+**[Diabetic Retinopathy Grading](https://github.com/skerk001/diabetic-retinopathy-research).** CNNs for 5-class retinopathy grading on APTOS 2019. Pretrained ResNet-50 at 384 px: 84.0% accuracy, weighted F1 = 0.844, quadratic weighted kappa = 0.916 on 701 held-out test images.
 
 ## Methods
 
